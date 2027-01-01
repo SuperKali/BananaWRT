@@ -70,7 +70,7 @@ Each channel has its own configuration and CI workflow. All of them publish to `
 
 | Channel | Source | Kernel | Packages | Built | For |
 |---|---|---|---|---|---|
-| Stable | ImmortalWRT `25.12.2` | 6.12 | apk | 1st of each month | Most users |
+| Stable | ImmortalWRT `25.12.3` | 6.12 | apk | 1st of each month | Most users |
 | Oldstable | ImmortalWRT `24.10.7` | 6.6 | opkg | 15th of each month | Devices not yet moved to 25.12 |
 | MTK vendor | [`immortalwrt-mt798x-rebase`](https://github.com/SuperKali/immortalwrt-mt798x-rebase) branch `25.12-linkup` | 6.12 | apk | Every Tuesday | MediaTek's own Wi-Fi driver, hardware NAT and USB offload |
 | Nightly | Next ImmortalWRT pre-release | | | On demand | Testing; paused until a newer upstream line exists |
